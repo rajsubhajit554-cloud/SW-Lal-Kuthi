@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
     <meta charset="UTF-8">
@@ -8,12 +8,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Hind+Siliguri:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css?v=1.3">
+    <link rel="stylesheet" href="christmas-theme.css?v=1.0">
 </head>
-<body class="no-scroll diwali-theme">
+<body class="no-scroll">
     <!-- Preloader Screen -->
     <div id="preloader">
         <div class="preloader-content">
-            <div class="preloader-diya-glow">🪔</div>
             <h1 class="preloader-title">Welcome to <br><span class="highlight">Lal Kuthi</span></h1>
             <div class="preloader-loader">
                 <div class="loader-bar"></div>
@@ -21,32 +21,18 @@
         </div>
     </div>
     <!-- Navbar -->
-        <!-- Hanging Decorative Diwali Toran & Lanterns -->
-    <div class="diwali-hanging-toran" aria-hidden="true">
-        <div class="toran-string"></div>
-        <div class="toran-items">
-            <span class="toran-lantern tl1">🏮</span>
-            <span class="toran-diya td1">🪔</span>
-            <span class="toran-flower tf1">🏵️</span>
-            <span class="toran-lantern tl2">🏮</span>
-            <span class="toran-diya td2">🪔</span>
-            <span class="toran-flower tf2">🏵️</span>
-            <span class="toran-lantern tl3">🏮</span>
-            <span class="toran-diya td3">🪔</span>
-            <span class="toran-lantern tl4">🏮</span>
-        </div>
-    </div>
     <nav class="navbar">
         <div class="logo-container">
             <img src="assets/lal_kuthi_logo.webp" alt="Lal Kuthi Logo" class="logo-brand-img">
             <div class="logo-text-wrapper">
                 <span class="animated-football-header" title="Diwali Celebration">
-                    <img src="assets/diwali_run_icon.webp" alt="Mahalaya Run Icon" style="object-fit: contain; filter: drop-shadow(0 2px 5px rgba(183, 28, 28, 0.4)) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));">
+                    <img src="assets/christmas_run_icon.webp?v=2" alt="Santa Sleigh with Gifts"
+                        style="object-fit: contain; filter: none;">
                 </span>
                 <span class="logo-text">Lal Kuthi</span>
             </div>
         </div>
-        <span class="rath-yatra-header-text diwali-header-text">✨ শুভ দীপাবলি ও কালীপূজা 🪔</span>
+        <span class="rath-yatra-header-text diwali-header-text">MERRY CHRISTMAS</span>
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#menu">Menu</a></li>
@@ -63,15 +49,10 @@
         <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-bg banner-box">
-            <img src="assets/diwali_greeting_banner.webp" alt="Happy Diwali Festival Banner" class="active">
-            <img src="assets/hero_banner_1.webp" alt="Lal Kuthi Banner 1">
-            <img src="assets/hero_banner_2.webp" alt="Lal Kuthi Banner 2">
+            <img src="assets/banner/christmas_banner_1.webp" alt="Merry Christmas Banner" class="active">
+            <img src="assets/banner/hero_banner_1.webp" alt="Lal Kuthi Banner 1">
+            <img src="assets/banner/hero_banner_2.webp" alt="Lal Kuthi Banner 2">
             <div class="overlay"></div>
-        </div>
-        <!-- Interactive Diwali Fireworks Canvas Overlay -->
-        <canvas id="diwali-fireworks-canvas"></canvas>
-        <div class="hero-diwali-badge">
-            <span class="sparkle-star">✦</span> Happy Diwali 2026 <span class="sparkle-star">✦</span>
         </div>
         <!-- Click/Hover Zones for Banner Control -->
         <div class="hero-nav-zone left-zone" title="Previous Image"></div>
@@ -162,7 +143,7 @@
                 <div class="food-menu-card" data-category="thali">
                     <div class="food-card-badge bestseller">Bestseller</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_chicken_thali.webp" alt="Chicken Thali" loading="lazy">
+                        <img src="assets/menu/menu_chicken_thali.webp" alt="Chicken Thali" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Chicken Thali</h3>
@@ -178,7 +159,7 @@
                 <div class="food-menu-card" data-category="thali">
                     <div class="food-card-badge popular">Popular</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_fish_thali.webp" alt="Fish Thali" loading="lazy">
+                        <img src="assets/menu/menu_fish_thali.webp" alt="Fish Thali" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Fish Thali</h3>
@@ -194,7 +175,7 @@
                 <div class="food-menu-card" data-category="thali">
                     <div class="food-card-badge special">Favorite</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_egg_thali.webp" alt="Egg Thali" loading="lazy">
+                        <img src="assets/menu/menu_egg_thali.webp" alt="Egg Thali" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Egg Thali</h3>
@@ -210,7 +191,7 @@
                 <div class="food-menu-card" data-category="thali">
                     <div class="food-card-badge pure-veg">Pure Veg</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_veg_thali.webp" alt="Veg Thali" loading="lazy">
+                        <img src="assets/menu/menu_veg_thali.webp" alt="Veg Thali" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Veg Thali</h3>
@@ -226,7 +207,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge chef">Chef Special</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_butter_dal_fry.webp" alt="Butter Dal Fry" loading="lazy">
+                        <img src="assets/menu/menu_butter_dal_fry.webp" alt="Butter Dal Fry" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Butter Dal Fry</h3>
@@ -242,7 +223,7 @@
                 <div class="food-menu-card" data-category="snacks">
                     <div class="food-card-badge popular">6 Pcs</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_chicken_nuggets.webp" alt="Chicken Nuggets" loading="lazy">
+                        <img src="assets/menu/menu_chicken_nuggets.webp" alt="Chicken Nuggets" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Chicken Nuggets</h3>
@@ -258,7 +239,7 @@
                 <div class="food-menu-card" data-category="snacks">
                     <div class="food-card-badge pure-veg">Big Size</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_aloo_tikki.webp" alt="Aloo Tikki Big Size" loading="lazy">
+                        <img src="assets/menu/menu_aloo_tikki.webp" alt="Aloo Tikki Big Size" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Aloo Tikki 6P</h3>
@@ -274,7 +255,7 @@
                 <div class="food-menu-card" data-category="snacks">
                     <div class="food-card-badge popular">Hot</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_egg_maggie.webp" alt="Egg Maggie" loading="lazy">
+                        <img src="assets/menu/menu_egg_maggie.webp" alt="Egg Maggie" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Egg Maggie</h3>
@@ -290,7 +271,7 @@
                 <div class="food-menu-card" data-category="snacks">
                     <div class="food-card-badge pure-veg">Veg</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_egg_maggie.webp" alt="Veg Maggie" loading="lazy">
+                        <img src="assets/menu/menu_egg_maggie.webp" alt="Veg Maggie" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Veg Maggie</h3>
@@ -306,7 +287,7 @@
                 <div class="food-menu-card" data-category="snacks">
                     <div class="food-card-badge special">Breakfast</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu6.webp" alt="Bread Omelette Jam Butter" loading="lazy">
+                        <img src="assets/menu/menu6.webp" alt="Bread Omelette Jam Butter" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Bread Omelette</h3>
@@ -322,7 +303,7 @@
                 <div class="food-menu-card" data-category="beverages">
                     <div class="food-card-badge special">Hot</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_tea_coffee.webp" alt="Coffee" loading="lazy">
+                        <img src="assets/menu/menu_tea_coffee.webp" alt="Coffee" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Milk / Black Coffee</h3>
@@ -338,7 +319,7 @@
                 <div class="food-menu-card" data-category="beverages">
                     <div class="food-card-badge bestseller">Chai</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_tea_coffee.webp" alt="Tea" loading="lazy">
+                        <img src="assets/menu/menu_tea_coffee.webp" alt="Tea" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Black / Milk Tea</h3>
@@ -354,7 +335,7 @@
                 <div class="food-menu-card" data-category="beverages">
                     <div class="food-card-badge pure-veg">Healthy</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_tea_coffee.webp" alt="Green Tea" loading="lazy">
+                        <img src="assets/menu/menu_tea_coffee.webp" alt="Green Tea" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Green Tea</h3>
@@ -370,7 +351,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge popular">4 Pcs</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_chicken_thali.webp" alt="Extra Chicken" loading="lazy">
+                        <img src="assets/menu/menu_chicken_thali.webp" alt="Extra Chicken" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Chicken (4P)</h3>
@@ -386,7 +367,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge special">Special</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu3.webp" alt="Extra Mutton" loading="lazy">
+                        <img src="assets/menu/menu3.webp" alt="Extra Mutton" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Mutton (1P)</h3>
@@ -402,7 +383,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge popular">1 Pc</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_fish_thali.webp" alt="Extra Fish" loading="lazy">
+                        <img src="assets/menu/menu_fish_thali.webp" alt="Extra Fish" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Fish (1P)</h3>
@@ -418,7 +399,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge pure-veg">Fresh</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_veg_thali.webp" alt="Green Salad" loading="lazy">
+                        <img src="assets/menu/menu_veg_thali.webp" alt="Green Salad" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Green Salad</h3>
@@ -434,7 +415,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge special">2 Pcs</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_egg_thali.webp" alt="Extra Egg 2P" loading="lazy">
+                        <img src="assets/menu/menu_egg_thali.webp" alt="Extra Egg 2P" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Egg (2P)</h3>
@@ -450,7 +431,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge popular">1 Plate</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_veg_thali.webp" alt="Extra Rice" loading="lazy">
+                        <img src="assets/menu/menu_veg_thali.webp" alt="Extra Rice" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Rice</h3>
@@ -466,7 +447,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge pure-veg">Per Pc</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu2.webp" alt="Extra Misti Papad Roti" loading="lazy">
+                        <img src="assets/menu/menu2.webp" alt="Extra Misti Papad Roti" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Misti / Papad / Roti</h3>
@@ -482,7 +463,7 @@
                 <div class="food-menu-card" data-category="extras">
                     <div class="food-card-badge pure-veg">Side Bowl</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu_butter_dal_fry.webp" alt="Extra Sabji Dal Vaji" loading="lazy">
+                        <img src="assets/menu/menu_butter_dal_fry.webp" alt="Extra Sabji Dal Vaji" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Extra Sabji / Dal / Vaji</h3>
@@ -498,7 +479,7 @@
                 <div class="food-menu-card" data-category="beverages">
                     <div class="food-card-badge pure-veg">Mineral</div>
                     <div class="food-card-img-box">
-                        <img src="assets/menu5.webp" alt="Water Bottle" loading="lazy">
+                        <img src="assets/menu/menu5.webp" alt="Water Bottle" loading="lazy">
                     </div>
                     <div class="food-card-body">
                         <h3 class="food-title">Water Bottle</h3>
@@ -520,10 +501,10 @@
         <div class="reviews-slider-container">
             <div class="reviews-slider">
                 <div class="review-slide active">
-                    <img src="assets/review_1.webp" alt="Customer Review 1" loading="lazy">
+                    <img src="assets/review/review_1.webp" alt="Customer Review 1" loading="lazy">
                 </div>
                 <div class="review-slide">
-                    <img src="assets/review_2.webp" alt="Customer Review 2" loading="lazy">
+                    <img src="assets/review/review_2.webp" alt="Customer Review 2" loading="lazy">
                 </div>
             </div>
             
@@ -640,7 +621,7 @@
                     </div>
                     <div class="full-menu-modal-header-right">
                         <a href="#modal-order-timings" class="menu-modal-timing-btn" id="modal-timing-btn" title="Order Timings">
-                            <i class="fas fa-clock"></i> <span>Timings</span>
+                            <i class="fas fa-arrow-down"></i> <span>Timings</span>
                         </a>
                         <a href="tel:919064238377" class="menu-modal-call-btn">
                             <i class="fas fa-phone-alt"></i> <span>919064238377</span>
@@ -737,7 +718,7 @@
                         <div class="food-menu-card" data-category="thali" data-keywords="chicken thali murgi murgir mangsho rice dal sabji thali">
                             <div class="food-card-badge bestseller">Bestseller</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_chicken_thali.webp" alt="Chicken Thali" loading="lazy">
+                                <img src="assets/menu/menu_chicken_thali.webp" alt="Chicken Thali" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Chicken Thali</h3>
@@ -753,7 +734,7 @@
                         <div class="food-menu-card" data-category="thali" data-keywords="fish thali macher thali mach jhol rui katla rice dal thali">
                             <div class="food-card-badge popular">Popular</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_fish_thali.webp" alt="Fish Thali" loading="lazy">
+                                <img src="assets/menu/menu_fish_thali.webp" alt="Fish Thali" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Fish Thali</h3>
@@ -769,7 +750,7 @@
                         <div class="food-menu-card" data-category="thali" data-keywords="egg thali dimer thali dim kosha rice dal thali">
                             <div class="food-card-badge special">Favorite</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_egg_thali.webp" alt="Egg Thali" loading="lazy">
+                                <img src="assets/menu/menu_egg_thali.webp" alt="Egg Thali" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Egg Thali</h3>
@@ -785,7 +766,7 @@
                         <div class="food-menu-card" data-category="thali" data-keywords="veg thali niramish thali paneer dal sabji rice mishti doi">
                             <div class="food-card-badge pure-veg">Pure Veg</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_veg_thali.webp" alt="Veg Thali" loading="lazy">
+                                <img src="assets/menu/menu_veg_thali.webp" alt="Veg Thali" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Veg Thali</h3>
@@ -801,7 +782,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="butter dal fry yellow dal tadka veg">
                             <div class="food-card-badge chef">Chef Special</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_butter_dal_fry.webp" alt="Butter Dal Fry" loading="lazy">
+                                <img src="assets/menu/menu_butter_dal_fry.webp" alt="Butter Dal Fry" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Butter Dal Fry</h3>
@@ -817,7 +798,7 @@
                         <div class="food-menu-card" data-category="snacks" data-keywords="chicken nuggets 6p fried snacks non-veg">
                             <div class="food-card-badge popular">6 Pcs</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_chicken_nuggets.webp" alt="Chicken Nuggets" loading="lazy">
+                                <img src="assets/menu/menu_chicken_nuggets.webp" alt="Chicken Nuggets" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Chicken Nuggets</h3>
@@ -833,7 +814,7 @@
                         <div class="food-menu-card" data-category="snacks" data-keywords="aloo tikki potato cutlet snacks big size veg">
                             <div class="food-card-badge pure-veg">Big Size</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_aloo_tikki.webp" alt="Aloo Tikki Big Size" loading="lazy">
+                                <img src="assets/menu/menu_aloo_tikki.webp" alt="Aloo Tikki Big Size" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Aloo Tikki 6P</h3>
@@ -849,7 +830,7 @@
                         <div class="food-menu-card" data-category="snacks" data-keywords="egg maggie noodles masala snacks">
                             <div class="food-card-badge popular">Hot</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_egg_maggie.webp" alt="Egg Maggie" loading="lazy">
+                                <img src="assets/menu/menu_egg_maggie.webp" alt="Egg Maggie" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Egg Maggie</h3>
@@ -865,7 +846,7 @@
                         <div class="food-menu-card" data-category="snacks" data-keywords="veg maggie masala noodles snacks vegetarian">
                             <div class="food-card-badge pure-veg">Veg</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_egg_maggie.webp" alt="Veg Maggie" loading="lazy">
+                                <img src="assets/menu/menu_egg_maggie.webp" alt="Veg Maggie" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Veg Maggie</h3>
@@ -881,7 +862,7 @@
                         <div class="food-menu-card" data-category="snacks" data-keywords="bread omelette jam butter breakfast toast egg">
                             <div class="food-card-badge special">Breakfast</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu6.webp" alt="Bread Omelette Jam Butter" loading="lazy">
+                                <img src="assets/menu/menu6.webp" alt="Bread Omelette Jam Butter" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Bread Omelette</h3>
@@ -897,7 +878,7 @@
                         <div class="food-menu-card" data-category="beverages" data-keywords="coffee milk coffee black coffee hot drink beverages espresso">
                             <div class="food-card-badge special">Hot</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_tea_coffee.webp" alt="Milk and Black Coffee" loading="lazy">
+                                <img src="assets/menu/menu_tea_coffee.webp" alt="Milk and Black Coffee" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Milk / Black Coffee</h3>
@@ -913,7 +894,7 @@
                         <div class="food-menu-card" data-category="beverages" data-keywords="tea chai milk tea black tea masala chai beverage">
                             <div class="food-card-badge bestseller">Chai</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_tea_coffee.webp" alt="Black and Milk Tea" loading="lazy">
+                                <img src="assets/menu/menu_tea_coffee.webp" alt="Black and Milk Tea" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Black / Milk Tea</h3>
@@ -929,7 +910,7 @@
                         <div class="food-menu-card" data-category="beverages" data-keywords="green tea healthy detox hot beverage">
                             <div class="food-card-badge pure-veg">Healthy</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_tea_coffee.webp" alt="Green Tea" loading="lazy">
+                                <img src="assets/menu/menu_tea_coffee.webp" alt="Green Tea" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Green Tea</h3>
@@ -945,7 +926,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra chicken 4p murgir mangsho chicken curry side non-veg">
                             <div class="food-card-badge popular">4 Pcs</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_chicken_thali.webp" alt="Extra Chicken 4P" loading="lazy">
+                                <img src="assets/menu/menu_chicken_thali.webp" alt="Extra Chicken 4P" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Chicken (4P)</h3>
@@ -961,7 +942,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra mutton 1p khasi mangsho mutton kosha special non-veg">
                             <div class="food-card-badge special">Special</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu3.webp" alt="Extra Mutton 1P" loading="lazy">
+                                <img src="assets/menu/menu3.webp" alt="Extra Mutton 1P" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Mutton (1P)</h3>
@@ -977,7 +958,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra fish 1p macher jhol rui katla side non-veg">
                             <div class="food-card-badge popular">1 Pc</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_fish_thali.webp" alt="Extra Fish 1P" loading="lazy">
+                                <img src="assets/menu/menu_fish_thali.webp" alt="Extra Fish 1P" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Fish (1P)</h3>
@@ -993,7 +974,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="green salad cucumber tomato onion lemon salad veg">
                             <div class="food-card-badge pure-veg">Fresh</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_veg_thali.webp" alt="Green Salad" loading="lazy">
+                                <img src="assets/menu/menu_veg_thali.webp" alt="Green Salad" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Green Salad</h3>
@@ -1009,7 +990,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra egg 2p dim egg curry side non-veg">
                             <div class="food-card-badge special">2 Pcs</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_egg_thali.webp" alt="Extra Egg 2P" loading="lazy">
+                                <img src="assets/menu/menu_egg_thali.webp" alt="Extra Egg 2P" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Egg (2P)</h3>
@@ -1025,7 +1006,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra rice bhat rice portion veg side">
                             <div class="food-card-badge popular">1 Plate</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_veg_thali.webp" alt="Extra Rice" loading="lazy">
+                                <img src="assets/menu/menu_veg_thali.webp" alt="Extra Rice" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Rice</h3>
@@ -1041,7 +1022,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra misti papad roti sweet flatbread side">
                             <div class="food-card-badge pure-veg">Per Pc</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu2.webp" alt="Extra Misti Papad Roti" loading="lazy">
+                                <img src="assets/menu/menu2.webp" alt="Extra Misti Papad Roti" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Misti / Papad / Roti</h3>
@@ -1057,7 +1038,7 @@
                         <div class="food-menu-card" data-category="extras" data-keywords="extra sabji dal vaji butter dal fry veg side">
                             <div class="food-card-badge pure-veg">Side Bowl</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu_butter_dal_fry.webp" alt="Extra Sabji Dal Vaji" loading="lazy">
+                                <img src="assets/menu/menu_butter_dal_fry.webp" alt="Extra Sabji Dal Vaji" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Extra Sabji / Dal / Vaji</h3>
@@ -1073,7 +1054,7 @@
                         <div class="food-menu-card" data-category="beverages" data-keywords="water bottle 1l 2l mineral water drink">
                             <div class="food-card-badge pure-veg">Mineral</div>
                             <div class="food-card-img-box">
-                                <img src="assets/menu5.webp" alt="Packaged Water Bottle" loading="lazy">
+                                <img src="assets/menu/menu5.webp" alt="Packaged Water Bottle" loading="lazy">
                             </div>
                             <div class="food-card-body">
                                 <h3 class="food-title">Water Bottle</h3>
@@ -1129,20 +1110,7 @@
             </div>
         </div>
     </div>
-
-        <!-- Interactive Diwali Diya Bar along bottom -->
-    <div class="diwali-diya-bar" id="diwali-diya-bar" title="Interactive Diwali Diyas - Click to Light / Extinguish">
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-        <div class="interactive-diya-item"><div class="diya-flame"></div><div class="diya-pot"></div></div>
-    </div>
     <script src="script.js?v=1.4"></script>
+    <script src="christmas-theme.js?v=1.0"></script>
     </body>
 </html>
